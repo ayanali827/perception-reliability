@@ -1,0 +1,171 @@
+{
+  "model": "yolov8s",
+  "condition": "occlusion_patch_s5",
+  "sensor": "camera",
+  "split": "val_subset",
+  "num_frames": 500,
+  "split_sha256": "abf97d513bf2f229fb2f0d1a0001dc7ee3711f8d98702a904088d65abcaa24a2",
+  "config_sha256": "63c253f3b10d249a7e1715777548e7a64455547bec3dca6496769f856a21bb3d",
+  "git": {
+    "commit": "77348964275bf2660892bc7672b8f1b7af7bc9e6",
+    "uncommitted_changes": false
+  },
+  "timestamp_utc": "2026-12-18T07:01:32+00:00",
+  "deployed_score_threshold": 0.3,
+  "metrics": {
+    "ap_2d_iou50": {
+      "Car": {
+        "r40": {
+          "easy": 28.51684782082956,
+          "moderate": 28.637939370888095,
+          "hard": 25.525197525278653
+        },
+        "r11": {
+          "easy": 28.404343702113895,
+          "moderate": 29.63698381511972,
+          "hard": 26.974223489244714
+        }
+      },
+      "Pedestrian": {
+        "r40": {
+          "easy": 10.47483684868743,
+          "moderate": 4.733159006215645,
+          "hard": 4.034964194437378
+        },
+        "r11": {
+          "easy": 16.900286814356797,
+          "moderate": 12.45409002182924,
+          "hard": 11.455391046648499
+        }
+      }
+    },
+    "car": {
+      "match_iou": 0.5,
+      "match_type": "2d",
+      "recall": {
+        "all": {
+          "value": 0.33064516129032256,
+          "count": 615,
+          "total": 1860
+        },
+        "by_occlusion": {
+          "0": {
+            "value": 0.4914712153518124,
+            "count": 461,
+            "total": 938
+          },
+          "1": {
+            "value": 0.22064777327935223,
+            "count": 109,
+            "total": 494
+          },
+          "2": {
+            "value": 0.09116022099447514,
+            "count": 33,
+            "total": 362
+          }
+        },
+        "by_distance_m": {
+          "0-20": {
+            "value": 0.4309559939301973,
+            "count": 284,
+            "total": 659
+          },
+          "20-40": {
+            "value": 0.31409395973154364,
+            "count": 234,
+            "total": 745
+          },
+          "40-1000": {
+            "value": 0.21271929824561403,
+            "count": 97,
+            "total": 456
+          }
+        }
+      },
+      "d_ece": {
+        "value": 0.037707149702894384,
+        "num_detections": 5217,
+        "bins": [
+          {
+            "low": 0.0,
+            "high": 0.1,
+            "count": 1798,
+            "precision": 0.0728587319243604,
+            "mean_confidence": 0.07095845383759733
+          },
+          {
+            "low": 0.1,
+            "high": 0.2,
+            "count": 1324,
+            "precision": 0.15256797583081572,
+            "mean_confidence": 0.14176593655589126
+          },
+          {
+            "low": 0.2,
+            "high": 0.3,
+            "count": 602,
+            "precision": 0.23920265780730898,
+            "mean_confidence": 0.24834950166112954
+          },
+          {
+            "low": 0.3,
+            "high": 0.4,
+            "count": 420,
+            "precision": 0.3,
+            "mean_confidence": 0.34770547619047615
+          },
+          {
+            "low": 0.4,
+            "high": 0.5,
+            "count": 313,
+            "precision": 0.35782747603833864,
+            "mean_confidence": 0.44894920127795523
+          },
+          {
+            "low": 0.5,
+            "high": 0.6,
+            "count": 267,
+            "precision": 0.4868913857677903,
+            "mean_confidence": 0.549676404494382
+          },
+          {
+            "low": 0.6,
+            "high": 0.7,
+            "count": 236,
+            "precision": 0.4449152542372881,
+            "mean_confidence": 0.6485648305084747
+          },
+          {
+            "low": 0.7,
+            "high": 0.8,
+            "count": 155,
+            "precision": 0.5225806451612903,
+            "mean_confidence": 0.7468
+          },
+          {
+            "low": 0.8,
+            "high": 0.9,
+            "count": 96,
+            "precision": 0.6041666666666666,
+            "mean_confidence": 0.8425104166666667
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "count": 6,
+            "precision": 0.5,
+            "mean_confidence": 0.9126499999999999
+          }
+        ]
+      },
+      "failure_auroc": 0.7441578421578421,
+      "silent_miss_rate": {
+        "value": 0.4117647058823529,
+        "count": 28,
+        "total": 68
+      },
+      "false_positives_per_frame": 1.756
+    }
+  }
+}

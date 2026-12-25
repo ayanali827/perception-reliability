@@ -1,0 +1,20 @@
+@page { size: A4; margin: 17mm 18mm 18mm; @bottom-center { content: counter(page); font: 9pt "Liberation Sans", sans-serif; color: #666; } }
+body { font: 10pt/1.38 "Liberation Sans", Arial, sans-serif; color: #1a1a1a; max-width: none; margin: 0; padding: 0; }
+math { font-family: "DejaVu Math TeX Gyre", "Latin Modern Math", math; }
+header { text-align: left; margin-bottom: 4mm; border-bottom: 1px solid #bbb; }
+h1.title { font-size: 18pt; line-height: 1.2; margin: 0 0 2mm; }
+p.author, p.date { margin: 0 0 1mm; color: #555; }
+h2 { font-size: 13.5pt; margin: 5mm 0 1.5mm; break-after: avoid; }
+h3 { font-size: 11pt; margin: 3.5mm 0 1mm; break-after: avoid; }
+p { margin: 0 0 2mm; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 2mm; padding-left: 5.5mm; } li { margin-bottom: 0.7mm; } li > p { margin: 0; }
+figure { margin: 2mm 0 3mm; text-align: center; break-inside: avoid; }
+figcaption, caption { font-size: 8.8pt; color: #444; text-align: left; caption-side: top; padding: 1mm 0; }
+table { width: 100%; border-collapse: collapse; font-size: 8.6pt; line-height: 1.28; margin: 2mm 0 3.5mm; border-top: 1px solid #888; border-bottom: 1px solid #888; overflow: visible; display: table; }
+th { border-bottom: 1px solid #888; vertical-align: bottom; } th, td { padding: 0.8mm 1.5mm; } td { vertical-align: top; }
+tbody tr + tr td { border-top: 1px solid #e6e6e6; } tr, table { break-inside: avoid; } .appendix table, table.long { break-inside: auto; } td:first-child { min-width: 24mm; } .appendix td:first-child { white-space: nowrap; } thead { display: table-header-group; }
+caption { break-after: avoid; }
+code { font: 8.6pt "Liberation Mono", monospace; background: none; padding: 0; }
+.appendix { break-before: page; }
+.references { font-size: 8.8pt; }
+a { color: #1a5fb4; text-decoration: none; overflow-wrap: anywhere; }

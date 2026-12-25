@@ -1,0 +1,81 @@
+# Central configuration. Scripts read every number from here (no magic numbers in code).
+
+paths:
+  kitti_root: data/kitti            # contains training/{image_2,velodyne,calib,label_2} and ImageSets/
+  kitti_raw_zips: data/kitti/raw    # place the downloaded KITTI zips here
+  openpcdet: third_party/OpenPCDet
+  kitti_c_code: third_party/3D_Corruptions_AD
+  pointpillars_cfg: third_party/OpenPCDet/tools/cfgs/kitti_models/pointpillar.yaml
+  pointpillars_ckpt: checkpoints/pointpillar_7728.pth   # filename from OpenPCDet model zoo; verify
+  yolo_weights_dir: checkpoints
+  predictions: predictions          # KITTI-format detections, cached, not committed
+  fog_tables: data/fog_tables        # lookup tables of the LiDAR fog simulator (setup/INSTALL.md)
+  scratch: /tmp/perception_scratch  # corrupted data goes here, never into the repo
+  results: results
+  figures: figures
+  logs: logs
+
+seed: 42
+
+splits:
+  val_subset_size: 500
+  tune_slice_size: 100
+
+models:
+  lidar: pointpillars
+  lidar_published_car_moderate_3d_r11: 77.28   # OpenPCDet model zoo, full val split, for the sanity check
+  camera:
+    weights: yolov8s.pt
+    conf_threshold: 0.05       # low, so AP and calibration see the full score range
+    imgsz: 1280
+    nms_iou: 0.7               # Ultralytics default; applied again after merging classes
+    class_map:                 # COCO -> KITTI
+      car: Car
+      truck: Car
+      bus: Car
+      person: Pedestrian
+      bicycle: Cyclist
+
+evaluation:
+  classes: [Car]               # headline class; Pedestrian/Cyclist optional if time allows
+  iou_3d_car: 0.7
+  iou_2d: 0.5
+  iou_3d_loose: 0.5                # extra silent-miss figure: car found, but box imprecise
+  bootstrap_resamples: 200         # frame resamples for the 95 % interval of the sanity check
+  iou_dontcare: 0.5                # share of a detection inside a DontCare region to ignore it
+  recall_positions: 40         # R40
+  distance_bins_m: [0, 20, 40, 1000]
+  occlusion_levels: [0, 1, 2]
+  deployed_score_threshold: 0.3
+  calibration_bins: 10
+  safety_zone:
+    max_forward_m: 30.0
+    max_lateral_m: 2.0
+
+corruptions:
+  severities: [1, 3, 5]
+  lidar: [fog, snow, beam_reduction, point_dropout, local_dropout]
+  camera: [fog, snow, low_light, gaussian_noise, motion_blur, occlusion_patch]
+  workers: 4                       # processes that generate corrupted data
+  weather_max_azimuth_deg: 50      # simulate LiDAR fog/snow only this far left/right of forward
+  # Parameters of the corruptions not taken from KITTI-C; one value per severity 1..5.
+  fog_extinction_per_m: [0.005, 0.01, 0.02, 0.03, 0.06]   # camera beta = KITTI-C LiDAR alpha
+  fog_airlight: 200                # grey value of the fog, 0..255
+  snow_rate_mm_h: [0.20, 0.73, 1.5625, 3.125, 7.29]       # KITTI-C values (water equivalent)
+  beam_keep_every: [2, 3, 4, 6, 8] # 64 beams -> 32, 22, 16, 11, 8
+  low_light_gamma: [1.5, 2.0, 2.5, 3.0, 3.5]
+  low_light_photons: [400, 200, 100, 50, 25]              # photons of a white pixel
+  low_light_read_noise: [0.005, 0.01, 0.015, 0.02, 0.03]  # standard deviation, white = 1
+  occlusion_area: [0.1, 0.2, 0.3, 0.4, 0.5]               # covered share of each labelled box
+  occlusion_grey: 127
+
+fusion:
+  match_iou_2d: 0.5
+  alpha_grid: [0.5, 0.6, 0.7, 0.8, 0.9, 1.0]   # tuned on tune_slice only
+  dropout_cases: [camera_black, lidar_beam_reduction]
+  extrinsic_rotation_deg: [0.5, 1.0, 2.0]
+
+runtime:
+  warmup_frames: 20
+  timed_frames: 200
+  frame_budget_ms: 100         # 10 Hz LiDAR sweep

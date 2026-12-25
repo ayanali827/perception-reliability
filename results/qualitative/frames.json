@@ -1,0 +1,29 @@
+{
+  "rule": "Three example frames: a success, a fog failure and a miscalibration failure.\n\nThe frames are picked by rule, not by hand (evaluation subset; a car is found if a detection at\nor above the deployed threshold overlaps it with 3D IoU >= 0.7; ties: first frame):\n  success         most labelled cars within 40 m and at most partly occluded, all found, no\n                  false positive\n  fog             largest drop in labelled cars found from clean to the most severe fog, at any\n                  distance\n  miscalibration  largest drop in LiDAR-camera matches from clean to the largest rotation error\nThe choice is saved in ``results/qualitative/frames.json``.\n",
+  "threshold": 0.3,
+  "scenes": {
+    "success": {
+      "frame": "005371",
+      "condition": "clean",
+      "cars": 6,
+      "found": 6
+    },
+    "fog": {
+      "frame": "001625",
+      "condition": "fog_s5",
+      "cars": 10,
+      "found": 7,
+      "found_clean": 10
+    },
+    "miscalibration": {
+      "frame": "002295",
+      "condition": "miscalibration_2.0deg",
+      "matches_clean": 12,
+      "matches": 4
+    }
+  },
+  "git": {
+    "commit": "af91cb2b21280d7da7814cea0b90c35cc227ece5",
+    "uncommitted_changes": false
+  }
+}

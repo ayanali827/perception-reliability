@@ -1,0 +1,38 @@
+{
+  "alpha": 1.0,
+  "split": "tune_slice",
+  "num_frames": 100,
+  "objective": "Car moderate 3D AP R40, clean",
+  "candidates": [
+    {
+      "alpha": 0.5,
+      "ap_3d_moderate_r40": 76.65406627717746
+    },
+    {
+      "alpha": 0.6,
+      "ap_3d_moderate_r40": 76.69367198039872
+    },
+    {
+      "alpha": 0.7,
+      "ap_3d_moderate_r40": 76.7211623587663
+    },
+    {
+      "alpha": 0.8,
+      "ap_3d_moderate_r40": 76.71420526506057
+    },
+    {
+      "alpha": 0.9,
+      "ap_3d_moderate_r40": 76.70910131585684
+    },
+    {
+      "alpha": 1.0,
+      "ap_3d_moderate_r40": 76.75438743217956
+    }
+  ],
+  "lidar_only": 76.34579102429024,
+  "git": {
+    "commit": "72d971105ec3b39bce3efaa46bf432d3499429d3",
+    "uncommitted_changes": false
+  },
+  "timestamp_utc": "2026-12-18T07:08:49+00:00"
+}

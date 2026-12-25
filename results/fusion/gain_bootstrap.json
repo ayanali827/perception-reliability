@@ -1,0 +1,131 @@
+{
+  "quantity": "fused - LiDAR-only, Car moderate 3D AP R40",
+  "split": "val_subset",
+  "alpha": 1.0,
+  "resamples": 200,
+  "seed": 42,
+  "conditions": [
+    {
+      "condition": "clean",
+      "gain": 0.23875474666566276,
+      "ci95": [
+        -0.5551953225311685,
+        0.5587075046874319
+      ],
+      "excludes_zero": false
+    },
+    {
+      "condition": "fog_s5",
+      "gain": 0.39899402709680487,
+      "ci95": [
+        -0.715262107325325,
+        1.1324850820999603
+      ],
+      "excludes_zero": false
+    },
+    {
+      "condition": "snow_s5",
+      "gain": -1.7225689221737994,
+      "ci95": [
+        -2.375453438217061,
+        -0.6845814006649202
+      ],
+      "excludes_zero": true
+    },
+    {
+      "condition": "beam_reduction_s5",
+      "gain": 1.834101713047069,
+      "ci95": [
+        0.3009018298855317,
+        2.500918056324023
+      ],
+      "excludes_zero": true
+    },
+    {
+      "condition": "point_dropout_s5",
+      "gain": 0.02005972712407811,
+      "ci95": [
+        -0.3968737506072436,
+        1.15524996105021
+      ],
+      "excludes_zero": false
+    },
+    {
+      "condition": "local_dropout_s5",
+      "gain": 0.28220733007542265,
+      "ci95": [
+        -0.1863559712274959,
+        1.3902053553044715
+      ],
+      "excludes_zero": false
+    },
+    {
+      "condition": "low_light_s5",
+      "gain": -0.7741114270333895,
+      "ci95": [
+        -1.2880472324757217,
+        -0.19350139313233958
+      ],
+      "excludes_zero": true
+    },
+    {
+      "condition": "gaussian_noise_s5",
+      "gain": 0.08627153355327266,
+      "ci95": [
+        -0.10528040639468868,
+        0.2602581370774883
+      ],
+      "excludes_zero": false
+    },
+    {
+      "condition": "motion_blur_s5",
+      "gain": -1.023154127047519,
+      "ci95": [
+        -1.9810442844365361,
+        -0.3837459784750211
+      ],
+      "excludes_zero": true
+    },
+    {
+      "condition": "occlusion_patch_s5",
+      "gain": -2.2209020957878636,
+      "ci95": [
+        -3.1460438044314776,
+        -1.4112612060217187
+      ],
+      "excludes_zero": true
+    },
+    {
+      "condition": "miscalibration_0.5deg",
+      "gain": 0.16108910066918725,
+      "ci95": [
+        -0.7230157696222939,
+        0.5186324747392882
+      ],
+      "excludes_zero": false
+    },
+    {
+      "condition": "miscalibration_1.0deg",
+      "gain": -0.5841899580740915,
+      "ci95": [
+        -1.4315493542778444,
+        -0.2554361536472301
+      ],
+      "excludes_zero": true
+    },
+    {
+      "condition": "miscalibration_2.0deg",
+      "gain": -2.9763391281752547,
+      "ci95": [
+        -4.037171593650341,
+        -2.1767589055963983
+      ],
+      "excludes_zero": true
+    }
+  ],
+  "git": {
+    "commit": "94aebb2992dca4ea0560bdee63ec5139778c319c",
+    "uncommitted_changes": false
+  },
+  "timestamp_utc": "2026-12-18T07:14:29+00:00"
+}

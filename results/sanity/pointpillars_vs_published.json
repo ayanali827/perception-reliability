@@ -1,0 +1,33 @@
+{
+  "model": "pointpillars",
+  "split": "val_subset",
+  "num_frames": 500,
+  "metric": "Car moderate 3D AP, IoU 0.7",
+  "published_r11_full_val": 77.28,
+  "measured": {
+    "r40": 78.7111835876112,
+    "r11": 77.36566518501907
+  },
+  "gap_r11": 0.08566518501906728,
+  "bootstrap": {
+    "resamples": 200,
+    "seed": 42,
+    "ci95": {
+      "r40": [
+        75.77699031167468,
+        81.85828854433213
+      ],
+      "r11": [
+        74.51951446572536,
+        78.82790606340872
+      ]
+    }
+  },
+  "split_sha256": "abf97d513bf2f229fb2f0d1a0001dc7ee3711f8d98702a904088d65abcaa24a2",
+  "config_sha256": "552fc184fd207a6def210f6d9a8f8b55dfdd2687486d5e037d7b4ee3ada96986",
+  "git": {
+    "commit": "95edcb2c6dd001fbb3b1f4914de9ea2120f791a2",
+    "uncommitted_changes": false
+  },
+  "timestamp_utc": "2026-12-18T06:35:53+00:00"
+}

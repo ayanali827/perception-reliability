@@ -1,0 +1,803 @@
+{
+  "alarm_quantiles": [
+    0.025,
+    0.975
+  ],
+  "alarm_range_from": "tune_slice",
+  "eval_split": "val_subset",
+  "signals": {
+    "zone_density": {
+      "model": "pointpillars",
+      "normal_range": [
+        56.67395833333333,
+        102.41874999999999
+      ],
+      "num_conditions": 16,
+      "pearson": 0.37127176719155425,
+      "spearman": 0.5264705882352941,
+      "conditions": [
+        {
+          "condition": "clean",
+          "ap": 78.7111835876112,
+          "mean": 66.75070000000001,
+          "alarm_rate": 0.02,
+          "frames": 500
+        },
+        {
+          "condition": "fog_s1",
+          "ap": 79.35714019484557,
+          "mean": 65.95581666666666,
+          "alarm_rate": 0.012,
+          "frames": 500
+        },
+        {
+          "condition": "fog_s3",
+          "ap": 77.75287106465572,
+          "mean": 66.03018333333334,
+          "alarm_rate": 0.012,
+          "frames": 500
+        },
+        {
+          "condition": "fog_s5",
+          "ap": 74.16550473162049,
+          "mean": 69.40801666666667,
+          "alarm_rate": 0.008,
+          "frames": 500
+        },
+        {
+          "condition": "snow_s1",
+          "ap": 34.69328420120051,
+          "mean": 60.16686666666667,
+          "alarm_rate": 0.192,
+          "frames": 500
+        },
+        {
+          "condition": "snow_s3",
+          "ap": 33.2607167808481,
+          "mean": 61.2325,
+          "alarm_rate": 0.136,
+          "frames": 500
+        },
+        {
+          "condition": "snow_s5",
+          "ap": 36.4746920099066,
+          "mean": 62.47306666666667,
+          "alarm_rate": 0.112,
+          "frames": 500
+        },
+        {
+          "condition": "beam_reduction_s1",
+          "ap": 73.17815781086232,
+          "mean": 33.886783333333334,
+          "alarm_rate": 0.996,
+          "frames": 500
+        },
+        {
+          "condition": "beam_reduction_s3",
+          "ap": 57.0750143761775,
+          "mean": 17.02086666666667,
+          "alarm_rate": 0.998,
+          "frames": 500
+        },
+        {
+          "condition": "beam_reduction_s5",
+          "ap": 33.30984771426992,
+          "mean": 8.64475,
+          "alarm_rate": 1.0,
+          "frames": 500
+        },
+        {
+          "condition": "point_dropout_s1",
+          "ap": 78.97231656103901,
+          "mean": 62.75413333333333,
+          "alarm_rate": 0.066,
+          "frames": 500
+        },
+        {
+          "condition": "point_dropout_s3",
+          "ap": 77.43539441065934,
+          "mean": 54.73146666666668,
+          "alarm_rate": 0.786,
+          "frames": 500
+        },
+        {
+          "condition": "point_dropout_s5",
+          "ap": 75.11466427179722,
+          "mean": 46.70281666666666,
+          "alarm_rate": 0.926,
+          "frames": 500
+        },
+        {
+          "condition": "local_dropout_s1",
+          "ap": 76.6492159360757,
+          "mean": 66.52593333333333,
+          "alarm_rate": 0.014,
+          "frames": 500
+        },
+        {
+          "condition": "local_dropout_s3",
+          "ap": 75.80222349653559,
+          "mean": 66.08031666666668,
+          "alarm_rate": 0.014,
+          "frames": 500
+        },
+        {
+          "condition": "local_dropout_s5",
+          "ap": 69.95576602279604,
+          "mean": 65.62306666666666,
+          "alarm_rate": 0.018,
+          "frames": 500
+        }
+      ]
+    },
+    "points_in_view": {
+      "model": "pointpillars",
+      "normal_range": [
+        16544.525,
+        20350.35
+      ],
+      "num_conditions": 16,
+      "pearson": 0.4761161432471797,
+      "spearman": 0.6328184200331547,
+      "conditions": [
+        {
+          "condition": "clean",
+          "ap": 78.7111835876112,
+          "mean": 18837.738,
+          "alarm_rate": 0.088,
+          "frames": 500
+        },
+        {
+          "condition": "fog_s1",
+          "ap": 79.35714019484557,
+          "mean": 18837.738,
+          "alarm_rate": 0.088,
+          "frames": 500
+        },
+        {
+          "condition": "fog_s3",
+          "ap": 77.75287106465572,
+          "mean": 18837.6,
+          "alarm_rate": 0.088,
+          "frames": 500
+        },
+        {
+          "condition": "fog_s5",
+          "ap": 74.16550473162049,
+          "mean": 18811.084,
+          "alarm_rate": 0.086,
+          "frames": 500
+        },
+        {
+          "condition": "snow_s1",
+          "ap": 34.69328420120051,
+          "mean": 15650.376,
+          "alarm_rate": 0.682,
+          "frames": 500
+        },
+        {
+          "condition": "snow_s3",
+          "ap": 33.2607167808481,
+          "mean": 15666.82,
+          "alarm_rate": 0.682,
+          "frames": 500
+        },
+        {
+          "condition": "snow_s5",
+          "ap": 36.4746920099066,
+          "mean": 15653.198,
+          "alarm_rate": 0.682,
+          "frames": 500
+        },
+        {
+          "condition": "beam_reduction_s1",
+          "ap": 73.17815781086232,
+          "mean": 9536.384,
+          "alarm_rate": 1.0,
+          "frames": 500
+        },
+        {
+          "condition": "beam_reduction_s3",
+          "ap": 57.0750143761775,
+          "mean": 4908.418,
+          "alarm_rate": 1.0,
+          "frames": 500
+        },
+        {
+          "condition": "beam_reduction_s5",
+          "ap": 33.30984771426992,
+          "mean": 2498.72,
+          "alarm_rate": 1.0,
+          "frames": 500
+        },
+        {
+          "condition": "point_dropout_s1",
+          "ap": 78.97231656103901,
+          "mean": 17709.46,
+          "alarm_rate": 0.126,
+          "frames": 500
+        },
+        {
+          "condition": "point_dropout_s3",
+          "ap": 77.43539441065934,
+          "mean": 15446.124,
+          "alarm_rate": 0.892,
+          "frames": 500
+        },
+        {
+          "condition": "point_dropout_s5",
+          "ap": 75.11466427179722,
+          "mean": 13180.856,
+          "alarm_rate": 1.0,
+          "frames": 500
+        },
+        {
+          "condition": "local_dropout_s1",
+          "ap": 76.6492159360757,
+          "mean": 18679.022,
+          "alarm_rate": 0.084,
+          "frames": 500
+        },
+        {
+          "condition": "local_dropout_s3",
+          "ap": 75.80222349653559,
+          "mean": 18357.298,
+          "alarm_rate": 0.104,
+          "frames": 500
+        },
+        {
+          "condition": "local_dropout_s5",
+          "ap": 69.95576602279604,
+          "mean": 18033.594,
+          "alarm_rate": 0.158,
+          "frames": 500
+        }
+      ]
+    },
+    "brightness": {
+      "model": "yolov8s",
+      "normal_range": [
+        0.3142617965962553,
+        0.556197492764148
+      ],
+      "num_conditions": 20,
+      "pearson": 0.4187578029483916,
+      "spearman": -0.15488721804511277,
+      "conditions": [
+        {
+          "condition": "clean",
+          "ap": 89.43122313522949,
+          "mean": 0.38213165453095904,
+          "alarm_rate": 0.028,
+          "frames": 500
+        },
+        {
+          "condition": "fog_s1",
+          "ap": 89.42481732723552,
+          "mean": 0.4158714610865212,
+          "alarm_rate": 0.034,
+          "frames": 500
+        },
+        {
+          "condition": "fog_s3",
+          "ap": 85.69445057192716,
+          "mean": 0.49322502786359074,
+          "alarm_rate": 0.094,
+          "frames": 500
+        },
+        {
+          "condition": "fog_s5",
+          "ap": 71.57080293758449,
+          "mean": 0.6086025636438739,
+          "alarm_rate": 0.902,
+          "frames": 500
+        },
+        {
+          "condition": "snow_s1",
+          "ap": 80.5122064718731,
+          "mean": 0.41875090977048623,
+          "alarm_rate": 0.006,
+          "frames": 500
+        },
+        {
+          "condition": "snow_s3",
+          "ap": 69.12960308917351,
+          "mean": 0.46993552930803345,
+          "alarm_rate": 0.022,
+          "frames": 500
+        },
+        {
+          "condition": "snow_s5",
+          "ap": 68.0564172709809,
+          "mean": 0.5293038795986414,
+          "alarm_rate": 0.114,
+          "frames": 500
+        },
+        {
+          "condition": "low_light_s1",
+          "ap": 89.70110483052058,
+          "mean": 0.29600437268506424,
+          "alarm_rate": 0.776,
+          "frames": 500
+        },
+        {
+          "condition": "low_light_s3",
+          "ap": 79.08224656879268,
+          "mean": 0.22171934235775154,
+          "alarm_rate": 0.942,
+          "frames": 500
+        },
+        {
+          "condition": "low_light_s5",
+          "ap": 60.82556501205379,
+          "mean": 0.1897541352069918,
+          "alarm_rate": 0.96,
+          "frames": 500
+        },
+        {
+          "condition": "gaussian_noise_s1",
+          "ap": 86.76344449216516,
+          "mean": 0.37896903105435986,
+          "alarm_rate": 0.028,
+          "frames": 500
+        },
+        {
+          "condition": "gaussian_noise_s3",
+          "ap": 72.40031070288538,
+          "mean": 0.38551550908633864,
+          "alarm_rate": 0.016,
+          "frames": 500
+        },
+        {
+          "condition": "gaussian_noise_s5",
+          "ap": 17.50625287945212,
+          "mean": 0.40862220137221267,
+          "alarm_rate": 0.012,
+          "frames": 500
+        },
+        {
+          "condition": "motion_blur_s1",
+          "ap": 90.60163256241303,
+          "mean": 0.3808354877799618,
+          "alarm_rate": 0.028,
+          "frames": 500
+        },
+        {
+          "condition": "motion_blur_s3",
+          "ap": 86.72790186105284,
+          "mean": 0.3812020319250838,
+          "alarm_rate": 0.034,
+          "frames": 500
+        },
+        {
+          "condition": "motion_blur_s5",
+          "ap": 81.6374892054179,
+          "mean": 0.3814951061070446,
+          "alarm_rate": 0.04,
+          "frames": 500
+        },
+        {
+          "condition": "occlusion_patch_s1",
+          "ap": 86.25467480250846,
+          "mean": 0.38500236959955564,
+          "alarm_rate": 0.024,
+          "frames": 500
+        },
+        {
+          "condition": "occlusion_patch_s3",
+          "ap": 65.98828963979878,
+          "mean": 0.39067530940854134,
+          "alarm_rate": 0.02,
+          "frames": 500
+        },
+        {
+          "condition": "occlusion_patch_s5",
+          "ap": 28.637939370888095,
+          "mean": 0.3960557527317851,
+          "alarm_rate": 0.018,
+          "frames": 500
+        },
+        {
+          "condition": "black",
+          "ap": 0.0,
+          "mean": 0.0,
+          "alarm_rate": 1.0,
+          "frames": 500
+        }
+      ]
+    },
+    "contrast": {
+      "model": "yolov8s",
+      "normal_range": [
+        0.2682619388317296,
+        0.37745691189626845
+      ],
+      "num_conditions": 20,
+      "pearson": 0.48124969026282105,
+      "spearman": 0.4661654135338345,
+      "conditions": [
+        {
+          "condition": "clean",
+          "ap": 89.43122313522949,
+          "mean": 0.3164777325470393,
+          "alarm_rate": 0.088,
+          "frames": 500
+        },
+        {
+          "condition": "fog_s1",
+          "ap": 89.42481732723552,
+          "mean": 0.2862433698610763,
+          "alarm_rate": 0.286,
+          "frames": 500
+        },
+        {
+          "condition": "fog_s3",
+          "ap": 85.69445057192716,
+          "mean": 0.23176413290867764,
+          "alarm_rate": 0.84,
+          "frames": 500
+        },
+        {
+          "condition": "fog_s5",
+          "ap": 71.57080293758449,
+          "mean": 0.1638313397497984,
+          "alarm_rate": 1.0,
+          "frames": 500
+        },
+        {
+          "condition": "snow_s1",
+          "ap": 80.5122064718731,
+          "mean": 0.17353822612930786,
+          "alarm_rate": 1.0,
+          "frames": 500
+        },
+        {
+          "condition": "snow_s3",
+          "ap": 69.12960308917351,
+          "mean": 0.16437096103895066,
+          "alarm_rate": 1.0,
+          "frames": 500
+        },
+        {
+          "condition": "snow_s5",
+          "ap": 68.0564172709809,
+          "mean": 0.1413148550830854,
+          "alarm_rate": 1.0,
+          "frames": 500
+        },
+        {
+          "condition": "low_light_s1",
+          "ap": 89.70110483052058,
+          "mean": 0.3258571151452286,
+          "alarm_rate": 0.18,
+          "frames": 500
+        },
+        {
+          "condition": "low_light_s3",
+          "ap": 79.08224656879268,
+          "mean": 0.3202470786966012,
+          "alarm_rate": 0.26,
+          "frames": 500
+        },
+        {
+          "condition": "low_light_s5",
+          "ap": 60.82556501205379,
+          "mean": 0.3037632310308634,
+          "alarm_rate": 0.28,
+          "frames": 500
+        },
+        {
+          "condition": "gaussian_noise_s1",
+          "ap": 86.76344449216516,
+          "mean": 0.31010173467083985,
+          "alarm_rate": 0.07,
+          "frames": 500
+        },
+        {
+          "condition": "gaussian_noise_s3",
+          "ap": 72.40031070288538,
+          "mean": 0.3013391327136846,
+          "alarm_rate": 0.074,
+          "frames": 500
+        },
+        {
+          "condition": "gaussian_noise_s5",
+          "ap": 17.50625287945212,
+          "mean": 0.2922076684030894,
+          "alarm_rate": 0.036,
+          "frames": 500
+        },
+        {
+          "condition": "motion_blur_s1",
+          "ap": 90.60163256241303,
+          "mean": 0.30998669596295,
+          "alarm_rate": 0.114,
+          "frames": 500
+        },
+        {
+          "condition": "motion_blur_s3",
+          "ap": 86.72790186105284,
+          "mean": 0.30245727714066806,
+          "alarm_rate": 0.18,
+          "frames": 500
+        },
+        {
+          "condition": "motion_blur_s5",
+          "ap": 81.6374892054179,
+          "mean": 0.2971968931002319,
+          "alarm_rate": 0.226,
+          "frames": 500
+        },
+        {
+          "condition": "occlusion_patch_s1",
+          "ap": 86.25467480250846,
+          "mean": 0.31486604274233854,
+          "alarm_rate": 0.078,
+          "frames": 500
+        },
+        {
+          "condition": "occlusion_patch_s3",
+          "ap": 65.98828963979878,
+          "mean": 0.3117293115664019,
+          "alarm_rate": 0.08,
+          "frames": 500
+        },
+        {
+          "condition": "occlusion_patch_s5",
+          "ap": 28.637939370888095,
+          "mean": 0.3084036611139897,
+          "alarm_rate": 0.116,
+          "frames": 500
+        },
+        {
+          "condition": "black",
+          "ap": 0.0,
+          "mean": 0.0,
+          "alarm_rate": 1.0,
+          "frames": 500
+        }
+      ]
+    },
+    "match_rate": {
+      "model": "fusion",
+      "normal_range": [
+        0.25,
+        1.0
+      ],
+      "num_conditions": 32,
+      "pearson": -0.21656736964893109,
+      "spearman": -0.03995601173020528,
+      "conditions": [
+        {
+          "condition": "clean",
+          "ap": 78.94993833427687,
+          "mean": 0.7900859548934961,
+          "alarm_rate": 0.03837953091684435,
+          "frames": 469
+        },
+        {
+          "condition": "fog_s1",
+          "ap": 79.3214201060681,
+          "mean": 0.7851687023074888,
+          "alarm_rate": 0.044585987261146494,
+          "frames": 471
+        },
+        {
+          "condition": "snow_s1",
+          "ap": 34.060792044341895,
+          "mean": 0.8705178074743292,
+          "alarm_rate": 0.04106280193236715,
+          "frames": 414
+        },
+        {
+          "condition": "beam_reduction_s1",
+          "ap": 73.76625462533386,
+          "mean": 0.7907020109806486,
+          "alarm_rate": 0.039473684210526314,
+          "frames": 456
+        },
+        {
+          "condition": "point_dropout_s1",
+          "ap": 78.90048670754692,
+          "mean": 0.7924975873752077,
+          "alarm_rate": 0.0423728813559322,
+          "frames": 472
+        },
+        {
+          "condition": "local_dropout_s1",
+          "ap": 76.8400161450903,
+          "mean": 0.7897623728173662,
+          "alarm_rate": 0.038461538461538464,
+          "frames": 468
+        },
+        {
+          "condition": "low_light_s1",
+          "ap": 79.03649825039318,
+          "mean": 0.7812782480552652,
+          "alarm_rate": 0.04051172707889126,
+          "frames": 469
+        },
+        {
+          "condition": "gaussian_noise_s1",
+          "ap": 78.77529837974267,
+          "mean": 0.7593245036924197,
+          "alarm_rate": 0.04477611940298507,
+          "frames": 469
+        },
+        {
+          "condition": "motion_blur_s1",
+          "ap": 78.80132482107453,
+          "mean": 0.7931588433636464,
+          "alarm_rate": 0.031982942430703626,
+          "frames": 469
+        },
+        {
+          "condition": "occlusion_patch_s1",
+          "ap": 78.5659422271336,
+          "mean": 0.7852913184273302,
+          "alarm_rate": 0.03837953091684435,
+          "frames": 469
+        },
+        {
+          "condition": "fog_s3",
+          "ap": 78.07813499075908,
+          "mean": 0.7033596194990062,
+          "alarm_rate": 0.07515657620041753,
+          "frames": 479
+        },
+        {
+          "condition": "snow_s3",
+          "ap": 31.419227428110563,
+          "mean": 0.7871125757035982,
+          "alarm_rate": 0.08229426433915212,
+          "frames": 401
+        },
+        {
+          "condition": "beam_reduction_s3",
+          "ap": 56.874569536914954,
+          "mean": 0.7644847216275789,
+          "alarm_rate": 0.07252747252747253,
+          "frames": 455
+        },
+        {
+          "condition": "point_dropout_s3",
+          "ap": 78.31458748472035,
+          "mean": 0.8017450980670596,
+          "alarm_rate": 0.03837953091684435,
+          "frames": 469
+        },
+        {
+          "condition": "local_dropout_s3",
+          "ap": 76.25605934238082,
+          "mean": 0.791232555056779,
+          "alarm_rate": 0.038461538461538464,
+          "frames": 468
+        },
+        {
+          "condition": "low_light_s3",
+          "ap": 78.08947018334048,
+          "mean": 0.7200345680454535,
+          "alarm_rate": 0.05970149253731343,
+          "frames": 469
+        },
+        {
+          "condition": "gaussian_noise_s3",
+          "ap": 78.17721022965118,
+          "mean": 0.6304605374799517,
+          "alarm_rate": 0.10660980810234541,
+          "frames": 469
+        },
+        {
+          "condition": "motion_blur_s3",
+          "ap": 78.21165444066945,
+          "mean": 0.7554903352050137,
+          "alarm_rate": 0.04477611940298507,
+          "frames": 469
+        },
+        {
+          "condition": "occlusion_patch_s3",
+          "ap": 77.5209265795036,
+          "mean": 0.7308623696220486,
+          "alarm_rate": 0.06396588486140725,
+          "frames": 469
+        },
+        {
+          "condition": "fog_s5",
+          "ap": 74.56449875871729,
+          "mean": 0.42838359809999804,
+          "alarm_rate": 0.2701612903225806,
+          "frames": 496
+        },
+        {
+          "condition": "snow_s5",
+          "ap": 34.7521230877328,
+          "mean": 0.7623537473408607,
+          "alarm_rate": 0.10309278350515463,
+          "frames": 388
+        },
+        {
+          "condition": "beam_reduction_s5",
+          "ap": 35.14394942731699,
+          "mean": 0.6826148604925583,
+          "alarm_rate": 0.14148681055155876,
+          "frames": 417
+        },
+        {
+          "condition": "point_dropout_s5",
+          "ap": 75.1347239989213,
+          "mean": 0.8038651685194239,
+          "alarm_rate": 0.04680851063829787,
+          "frames": 470
+        },
+        {
+          "condition": "local_dropout_s5",
+          "ap": 70.23797335287146,
+          "mean": 0.7873965241090227,
+          "alarm_rate": 0.044967880085653104,
+          "frames": 467
+        },
+        {
+          "condition": "low_light_s5",
+          "ap": 77.93707216057781,
+          "mean": 0.549302521846288,
+          "alarm_rate": 0.15991471215351813,
+          "frames": 469
+        },
+        {
+          "condition": "gaussian_noise_s5",
+          "ap": 78.79745512116448,
+          "mean": 0.13975177274750836,
+          "alarm_rate": 0.7718550106609808,
+          "frames": 469
+        },
+        {
+          "condition": "motion_blur_s5",
+          "ap": 77.68802946056368,
+          "mean": 0.6827511903176812,
+          "alarm_rate": 0.0767590618336887,
+          "frames": 469
+        },
+        {
+          "condition": "occlusion_patch_s5",
+          "ap": 76.49028149182334,
+          "mean": 0.5521083468956883,
+          "alarm_rate": 0.14925373134328357,
+          "frames": 469
+        },
+        {
+          "condition": "camera_black",
+          "ap": 78.7111835876112,
+          "mean": 0.0,
+          "alarm_rate": 1.0,
+          "frames": 469
+        },
+        {
+          "condition": "miscalibration_0.5deg",
+          "ap": 78.87227268828039,
+          "mean": 0.7440158421361429,
+          "alarm_rate": 0.046908315565031986,
+          "frames": 469
+        },
+        {
+          "condition": "miscalibration_1.0deg",
+          "ap": 78.12699362953711,
+          "mean": 0.547069544440771,
+          "alarm_rate": 0.15565031982942432,
+          "frames": 469
+        },
+        {
+          "condition": "miscalibration_2.0deg",
+          "ap": 75.73484445943595,
+          "mean": 0.3173774625603825,
+          "alarm_rate": 0.3837953091684435,
+          "frames": 469
+        }
+      ]
+    }
+  },
+  "git": {
+    "commit": "de0b062c4492211a7af1747dfda878bde41639fd",
+    "uncommitted_changes": false
+  },
+  "timestamp_utc": "2026-12-18T07:27:33+00:00"
+}

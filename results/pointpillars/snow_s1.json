@@ -1,0 +1,205 @@
+{
+  "model": "pointpillars",
+  "condition": "snow_s1",
+  "sensor": "lidar",
+  "split": "val_subset",
+  "num_frames": 500,
+  "split_sha256": "abf97d513bf2f229fb2f0d1a0001dc7ee3711f8d98702a904088d65abcaa24a2",
+  "config_sha256": "63c253f3b10d249a7e1715777548e7a64455547bec3dca6496769f856a21bb3d",
+  "git": {
+    "commit": "77348964275bf2660892bc7672b8f1b7af7bc9e6",
+    "uncommitted_changes": false
+  },
+  "timestamp_utc": "2026-12-18T06:52:49+00:00",
+  "deployed_score_threshold": 0.3,
+  "metrics": {
+    "ap_2d_iou50": {
+      "Car": {
+        "r40": {
+          "easy": 88.25354992697292,
+          "moderate": 71.91514942989926,
+          "hard": 66.29529842976972
+        },
+        "r11": {
+          "easy": 86.20031541878895,
+          "moderate": 69.68049293232318,
+          "hard": 66.78341168081907
+        }
+      },
+      "Pedestrian": {
+        "r40": {
+          "easy": 70.01331764500678,
+          "moderate": 64.61717334885623,
+          "hard": 61.14540567990052
+        },
+        "r11": {
+          "easy": 69.05464164645619,
+          "moderate": 64.28779550071644,
+          "hard": 61.54837112512867
+        }
+      }
+    },
+    "ap_3d": {
+      "Car": {
+        "r40": {
+          "easy": 54.245786576114995,
+          "moderate": 34.69328420120051,
+          "hard": 31.741321528904052
+        },
+        "r11": {
+          "easy": 55.11030633388098,
+          "moderate": 37.53825704936279,
+          "hard": 34.33242761195198
+        }
+      }
+    },
+    "ap_bev": {
+      "Car": {
+        "r40": {
+          "easy": 70.43399568416888,
+          "moderate": 48.653148024813284,
+          "hard": 45.39125856301305
+        },
+        "r11": {
+          "easy": 68.71559586040772,
+          "moderate": 48.993044498317765,
+          "hard": 46.33496450583585
+        }
+      }
+    },
+    "car": {
+      "match_iou": 0.7,
+      "match_type": "3d",
+      "recall": {
+        "all": {
+          "value": 0.34408602150537637,
+          "count": 640,
+          "total": 1860
+        },
+        "by_occlusion": {
+          "0": {
+            "value": 0.4072494669509595,
+            "count": 382,
+            "total": 938
+          },
+          "1": {
+            "value": 0.3259109311740891,
+            "count": 161,
+            "total": 494
+          },
+          "2": {
+            "value": 0.20441988950276244,
+            "count": 74,
+            "total": 362
+          }
+        },
+        "by_distance_m": {
+          "0-20": {
+            "value": 0.6570561456752656,
+            "count": 433,
+            "total": 659
+          },
+          "20-40": {
+            "value": 0.23758389261744967,
+            "count": 177,
+            "total": 745
+          },
+          "40-1000": {
+            "value": 0.06578947368421052,
+            "count": 30,
+            "total": 456
+          }
+        }
+      },
+      "d_ece": {
+        "value": 0.13483754237288137,
+        "num_detections": 2360,
+        "bins": [
+          {
+            "low": 0.0,
+            "high": 0.1,
+            "count": 0,
+            "precision": null,
+            "mean_confidence": null
+          },
+          {
+            "low": 0.1,
+            "high": 0.2,
+            "count": 533,
+            "precision": 0.06566604127579738,
+            "mean_confidence": 0.14648649155722326
+          },
+          {
+            "low": 0.2,
+            "high": 0.3,
+            "count": 447,
+            "precision": 0.058165548098434,
+            "mean_confidence": 0.24873042505592843
+          },
+          {
+            "low": 0.3,
+            "high": 0.4,
+            "count": 315,
+            "precision": 0.09523809523809523,
+            "mean_confidence": 0.3475971428571428
+          },
+          {
+            "low": 0.4,
+            "high": 0.5,
+            "count": 240,
+            "precision": 0.31666666666666665,
+            "mean_confidence": 0.44801
+          },
+          {
+            "low": 0.5,
+            "high": 0.6,
+            "count": 197,
+            "precision": 0.4213197969543147,
+            "mean_confidence": 0.5476812182741118
+          },
+          {
+            "low": 0.6,
+            "high": 0.7,
+            "count": 166,
+            "precision": 0.5,
+            "mean_confidence": 0.6532421686746989
+          },
+          {
+            "low": 0.7,
+            "high": 0.8,
+            "count": 165,
+            "precision": 0.6545454545454545,
+            "mean_confidence": 0.751420606060606
+          },
+          {
+            "low": 0.8,
+            "high": 0.9,
+            "count": 169,
+            "precision": 0.8047337278106509,
+            "mean_confidence": 0.8499082840236687
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "count": 128,
+            "precision": 0.96875,
+            "mean_confidence": 0.9297578124999999
+          }
+        ]
+      },
+      "failure_auroc": 0.8649131224746531,
+      "silent_miss_rate": {
+        "value": 0.6323529411764706,
+        "count": 43,
+        "total": 68
+      },
+      "false_positives_per_frame": 1.48,
+      "silent_miss_rate_loose": {
+        "match_iou": 0.5,
+        "value": 0.3088235294117647,
+        "count": 21,
+        "total": 68
+      }
+    }
+  }
+}

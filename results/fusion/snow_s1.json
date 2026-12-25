@@ -1,0 +1,221 @@
+{
+  "model": "fusion",
+  "condition": "snow_s1",
+  "sensor": "fusion",
+  "split": "val_subset",
+  "num_frames": 500,
+  "split_sha256": "abf97d513bf2f229fb2f0d1a0001dc7ee3711f8d98702a904088d65abcaa24a2",
+  "config_sha256": "63c253f3b10d249a7e1715777548e7a64455547bec3dca6496769f856a21bb3d",
+  "git": {
+    "commit": "72d971105ec3b39bce3efaa46bf432d3499429d3",
+    "uncommitted_changes": false
+  },
+  "timestamp_utc": "2026-12-18T07:08:57+00:00",
+  "deployed_score_threshold": 0.3,
+  "metrics": {
+    "ap_2d_iou50": {
+      "Car": {
+        "r40": {
+          "easy": 90.50544466738785,
+          "moderate": 75.06508581521403,
+          "hard": 69.40202683179461
+        },
+        "r11": {
+          "easy": 90.30436131676034,
+          "moderate": 72.24993850406544,
+          "hard": 68.83765803101318
+        }
+      },
+      "Pedestrian": {
+        "r40": {
+          "easy": 79.85997481257029,
+          "moderate": 72.53967726084302,
+          "hard": 68.46230527380102
+        },
+        "r11": {
+          "easy": 78.16383012946176,
+          "moderate": 71.25198534580744,
+          "hard": 68.33942109169972
+        }
+      }
+    },
+    "ap_3d": {
+      "Car": {
+        "r40": {
+          "easy": 53.06375955916464,
+          "moderate": 34.060792044341895,
+          "hard": 30.771245729122963
+        },
+        "r11": {
+          "easy": 53.99542524080022,
+          "moderate": 36.39167886305707,
+          "hard": 33.497867716815946
+        }
+      }
+    },
+    "ap_bev": {
+      "Car": {
+        "r40": {
+          "easy": 68.65573526796501,
+          "moderate": 47.99468043246318,
+          "hard": 44.762575373159144
+        },
+        "r11": {
+          "easy": 66.59597313500726,
+          "moderate": 47.81782270450793,
+          "hard": 46.573694156404784
+        }
+      }
+    },
+    "car": {
+      "match_iou": 0.7,
+      "match_type": "3d",
+      "recall": {
+        "all": {
+          "value": 0.36774193548387096,
+          "count": 684,
+          "total": 1860
+        },
+        "by_occlusion": {
+          "0": {
+            "value": 0.42217484008528783,
+            "count": 396,
+            "total": 938
+          },
+          "1": {
+            "value": 0.3481781376518219,
+            "count": 172,
+            "total": 494
+          },
+          "2": {
+            "value": 0.24033149171270718,
+            "count": 87,
+            "total": 362
+          }
+        },
+        "by_distance_m": {
+          "0-20": {
+            "value": 0.6828528072837633,
+            "count": 450,
+            "total": 659
+          },
+          "20-40": {
+            "value": 0.26174496644295303,
+            "count": 195,
+            "total": 745
+          },
+          "40-1000": {
+            "value": 0.08552631578947369,
+            "count": 39,
+            "total": 456
+          }
+        }
+      },
+      "d_ece": {
+        "value": 0.2744944936440678,
+        "num_detections": 2360,
+        "bins": [
+          {
+            "low": 0.0,
+            "high": 0.1,
+            "count": 0,
+            "precision": null,
+            "mean_confidence": null
+          },
+          {
+            "low": 0.1,
+            "high": 0.2,
+            "count": 403,
+            "precision": 0.017369727047146403,
+            "mean_confidence": 0.14469814888337468
+          },
+          {
+            "low": 0.2,
+            "high": 0.3,
+            "count": 368,
+            "precision": 0.02717391304347826,
+            "mean_confidence": 0.2486778152173913
+          },
+          {
+            "low": 0.3,
+            "high": 0.4,
+            "count": 235,
+            "precision": 0.0425531914893617,
+            "mean_confidence": 0.3468737404255319
+          },
+          {
+            "low": 0.4,
+            "high": 0.5,
+            "count": 104,
+            "precision": 0.11538461538461539,
+            "mean_confidence": 0.4420048846153846
+          },
+          {
+            "low": 0.5,
+            "high": 0.6,
+            "count": 95,
+            "precision": 0.2,
+            "mean_confidence": 0.5478760315789475
+          },
+          {
+            "low": 0.6,
+            "high": 0.7,
+            "count": 87,
+            "precision": 0.26436781609195403,
+            "mean_confidence": 0.657294448275862
+          },
+          {
+            "low": 0.7,
+            "high": 0.8,
+            "count": 160,
+            "precision": 0.425,
+            "mean_confidence": 0.75201664375
+          },
+          {
+            "low": 0.8,
+            "high": 0.9,
+            "count": 281,
+            "precision": 0.43416370106761565,
+            "mean_confidence": 0.8554066654804271
+          },
+          {
+            "low": 0.9,
+            "high": 1.0,
+            "count": 627,
+            "precision": 0.6858054226475279,
+            "mean_confidence": 0.959444341307815
+          }
+        ]
+      },
+      "failure_auroc": 0.8805658668964255,
+      "silent_miss_rate": {
+        "value": 0.6323529411764706,
+        "count": 43,
+        "total": 68
+      },
+      "false_positives_per_frame": 1.81,
+      "silent_miss_rate_loose": {
+        "match_iou": 0.5,
+        "value": 0.27941176470588236,
+        "count": 19,
+        "total": 68
+      }
+    }
+  },
+  "fusion": {
+    "alpha": 1.0,
+    "inputs": {
+      "lidar": "snow_s1",
+      "camera": "snow_s1",
+      "rotation_deg": 0.0
+    },
+    "monitor": {
+      "match_rate": 0.8732057416267942,
+      "mean_frame_match_rate": 0.8705178074743292,
+      "frames_with_lidar_cars": 414,
+      "lidar_cars": 1254,
+      "matched_cars": 1095,
+      "camera_only_cars": 1349
+    }
+  }
+}
